@@ -235,9 +235,9 @@ This bibliography covers the M1–M31 candidates. Original access notes and acce
 
 - [Cunningham: Causal Inference: The Remix, Chapter 7](https://mixtape.scunning.com/07-instrumental_variables) · Location as stated in link label; documented topic association: Instrumental Variables and Natural Experiments · Last accessed: 2026-11-20 · [M21-L4](30-M21-L04.md)
 
-- [Cunningham: Causal Inference: The Remix, Chapter 9](https://mixtape.scunning.com/09-difference_in_differences) · Location as stated in link label; documented topic association: Difference-in-Differences and Regression Discontinuity · Last accessed: 2026-11-20 · [M21-L5](30-M21-L05.md)
+- [Cunningham: Causal Inference: The Remix, Chapter 9](https://mixtape.scunning.com/09-difference_in_differences) · Chapter 9: difference-in-differences; comparing changes between treatment and control groups · Last accessed: 2026-11-20 · [M21-L5](30-M21-L05.md)
 
-- [Cunningham: Causal Inference: The Remix, Chapter 6](https://mixtape.scunning.com/06-regression_discontinuity) · Location as stated in link label; documented topic association: Difference-in-Differences and Regression Discontinuity · Last accessed: 2026-11-20 · [M21-L5](30-M21-L05.md)
+- [Cunningham: Causal Inference: The Remix, Chapter 6](https://mixtape.scunning.com/06-regression_discontinuity) · Chapter 6: regression discontinuity; comparison at the assignment cutoff · Last accessed: 2026-11-20 · [M21-L5](30-M21-L05.md)
 
 - [Imai, Keele and Yamamoto (2010): Identification, Inference and Sensitivity Analysis for Causal Mediation Effects](https://imai.fas.harvard.edu/research/mediation/) · Location as stated in link label; documented topic association: Mediation, Sensitivity Analysis and Causal Machine Learning · Last accessed: 2026-11-20 · [M21-L6](30-M21-L06.md)
 
