@@ -453,6 +453,10 @@ This bibliography covers the M1–M31 candidates. Original access notes and acce
 - [scikit-learn 1.7 – Common pitfalls and recommended practices](https://scikit-learn.org/1.7/common_pitfalls.html) · Section 11.2.1: separation of training and test data · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
 - [NIST – AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) · Introduction: voluntary risk framework and generative AI profile (2024) · Last accessed: 2026-11-29 · Content verified: 2026-11-29 · [Introduction](10-Introduction.md)
 
+- [European Data Protection Board (EDPB) – Data protection basics](https://www.edpb.europa.eu/sme/learn-the-basics/data-protection-basics_en) · [M07-L08](30-M07-L08.md): Purpose, legal basis, data minimisation and storage limitation; [M28-L07](30-M28-L07.md): Legal basis and processing principles for personal data; not an interpretation of the AI Act · Web text reviewed: 2026-12-03; direct HTTP retrieval and current legal review pending · Access date unknown
+- [European Data Protection Board (EDPB) – Be compliant](https://www.edpb.europa.eu/sme/be-compliant/be-compliant_en) · [M07-L08](30-M07-L08.md): Data protection by design and by default; [M28-L08](30-M28-L08.md): Section How to conduct a data protection impact assessment: planned processing likely to present high risk; not a blanket AI classification · Web text reviewed: 2026-12-03; direct HTTP retrieval and current legal review pending · Access date unknown
+- [European Data Protection Board (EDPB) – Secure personal data](https://www.edpb.europa.eu/sme/be-compliant/secure-personal-data_en) · [M07-L08](30-M07-L08.md): Risk-based technical and organisational safeguards; [M28-L04](30-M28-L04.md): Sections Pseudonymisation and Anonymisation: residual identification risk; not evidence for the mathematical DP guarantee · Web text reviewed: 2026-12-03; direct HTTP retrieval and current legal review pending · Access date unknown
+
 ## Navigation {#S2}
 
 [Course introduction](20-Overview.md) · [Study path](50-Study-Path.md)
